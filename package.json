@@ -1,0 +1,32 @@
+{
+  "name": "mon-ui-kit",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "devDependencies": {
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "vite": "^8.4.0",
+    "storybook": "^11.0.5",
+    "@storybook/web-components-vite": "^11.0.5",
+    "@chromatic-com/storybook": "latest",
+    "@storybook/addon-vitest": "^11.0.5",
+    "@storybook/addon-a11y": "^11.0.5",
+    "@storybook/addon-docs": "^11.0.5",
+    "vitest": "latest",
+    "@vitest/browser-playwright": "latest",
+    "@vitest/coverage-v8": "latest",
+    "playwright": "latest"
+  },
+  "dependencies": {
+    "lit": "^3.3.3"
+  }
+}

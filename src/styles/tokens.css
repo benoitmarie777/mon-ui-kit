@@ -1,0 +1,120 @@
+/* ============================================================================================================================================================================================================
+ * Mon UI Kit - Design Tokens, toutes les couleurs du Ui KIT
+ * Theme clair et theme sombre
+ * ============================================================================================================================================================================================================= */
+
+
+/* ============================================================================================================================================================================================================
+ * Theme clair par defaut
+ * =============================================================================================================================================================================================================*/
+ 
+ :root {
+  /* ---Page demo ---- */
+  --fond-page : #ffffff; 
+  --fond-surface : #f8fafc; 
+  --ui-surface-vitrine : #f8fafc;
+  --fond-elevated : #ffffff;
+  --texte-principal : #09090b;
+  --texte-attenuee : #52525b;
+  --bordure-discrete : rgba(9, 9, 11, 0.09); /* Separateur */
+
+  /* --- Police des composants ---- */
+  --ui-police : 'Inter', system-ui, sans-serif;
+  /* --- Bouton principal ---- */
+
+  --ui-principale-fond : #09090b;
+  --ui-principale-survol : #1d1d1d;
+  --ui-principale-texte : #ffffff;
+
+  /* --- Bouton accent ---- */
+  --ui-accent-fond : #2563eb;
+  --ui-accent-survol : #0630a5;
+  --ui-accent-texte : #ffffff;
+
+  /* --- Bouton danger ---- */
+  --ui-danger-fond : #fee2e2;
+  --ui-danger-bordure : #fecaca;
+  --ui-danger-survol : #b91c1c;
+  --ui-danger-texte : #dc2626;
+
+  /* --- Bouton secondaire ---- */
+  --ui-secondaire-fond : rgba(9, 9, 11, 0.05);
+  --ui-secondaire-survol : rgba(9, 9, 11, 0.09); 
+  --ui-secondaire-texte : #09090b;
+
+  /* --- Bordure des composants ---- */
+  --ui-bordure : rgba(9, 9, 11, 0.12);
+  --ui-bordure-survol : rgba(9, 9, 11, 0.28);
+
+  /* --- Surfaces et textes des composants ---- */
+  --ui-surface : #ffffff;           /* fond de carte normale */
+  --ui-surface-discrete : #f4f4f5;  /* fond de carte discrete */
+  --ui-texte : #09090b;
+  --ui-texte-attenuee : #52525b;
+
+  /* --- Badge ---*/
+
+  --ui-badge-neutre-fond : #f3f4f6;
+  --ui-badge-neutre-texte : #374151;
+  --ui-badge-success-fond : #dcfce7;
+  --ui-badge-success-texte : #166534;
+  --ui-badge-alerte-fond : #fef3c7;
+  --ui-badge-alerte-texte : #92400e;
+  --ui-badge-danger-fond : #fee2e2;
+  --ui-badge-danger-texte : #991b1b;
+  --ui-badge-info-fond : #dbeafe;
+  --ui-badge-info-texte : #1e40af;
+
+  /* --- Focus des composants ---- */
+  --ui-anneau-focus: rgba(37, 99, 235, 0.45); 
+ }
+
+ /* ============================================================================================================================================================================================================
+ * Theme Sombre
+ * =============================================================================================================================================================================================================*/
+ html.dark {
+  /* ---Page demo ---- */
+  --fond-page : #07080d;
+  --fond-surface : #0f1118;
+  --fond-elevated : #131620;
+  --texte-principal : #f4f4f5;
+  --texte-attenuee : #9ca3af;
+  --bordure-discrete : rgba(255, 255, 255, 0.08); /* Separateur */
+
+  --ui-principale-fond : #ffffff;   /* Inversé : blanc sur fond sombre */
+  --ui-principale-survol : #e4e4e7;
+  --ui-principale-texte : #09090b;
+  --ui-surface-vitrine : #0f1118;
+
+  --ui-accent-fond : #3b82f6;
+  --ui-accent-survol : #2563eb;
+  --ui-accent-texte : #ffffff;
+
+  --ui-secondaire-fond : rgba(255, 255, 255, 0.07);
+  --ui-secondaire-survol : rgba(255, 255, 255, 0.12);
+  --ui-secondaire-texte : #f4f4f5;
+
+  --ui-bordure : rgba(255, 255, 255, 0.12);
+  --ui-bordure-survol : rgba(255, 255, 255, 0.25);
+
+  --ui-surface : #0f1118; 
+  --ui-surface-discrete : #141722;
+  --ui-texte : #f4f4f5;
+  --ui-texte-attenuee : #9ca3af;
+
+  --ui-anneau-focus: rgba(59, 130, 246, 0.45);
+ }
+
+ /* ----------- STYLES DE BASE ------------*/
+ /* Reset : supprime les marges et paddings par défaut du navigateur */
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* La largeur inclut padding et bordure */
+  }
+  body {
+    font-family: var(--ui-police);
+    background-color: var(--fond-page);
+    color: var(--texte-principal);
+    transition: background-color 0.25s ease, color 0.25s ease; /* Transition pour le changement de thème */
+  }

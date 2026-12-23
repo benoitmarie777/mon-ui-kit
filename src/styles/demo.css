@@ -1,0 +1,241 @@
+/**
+ * Fichier : demo.css
+ * Rôle    : styles de la page démo uniquement (mise en page, sections, vitrines).
+ *           Les couleurs viennent des tokens définis dans tokens.css.
+ *           Les composants (ui-button, ui-badge, ui-card) ont leurs propres styles.
+ */
+header{
+    border-bottom: 1px solid var(--ui-bordure);
+}
+.header-contenu{
+ 
+    max-width: 960px;
+    padding: 2rem;
+    margin: auto;
+    display: flex;
+    justify-content :space-between;
+    align-items: center;
+}
+.title{
+    display: flex;
+    align-items: center;
+    gap: 0.50rem;
+}
+header .bouton{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--ui-principale-fond);
+    height: 2rem;
+    width:  2rem;
+    border-radius: 50%;
+    color: var(--ui-principale-texte);
+    font-size: 0.75rem;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+header h3{
+    font-size: 1rem;
+    font-weight: 600;
+}
+.intro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 42rem;
+    margin: 0 auto 3rem;
+    gap: 1.5rem;
+}
+.intro p{
+    line-height: 1.6;
+    color: var(--ui-texte-attenuee);
+}
+.intro h1{
+    font-weight: 600;
+    font-size: 2.25rem;
+    line-break: 1.1;
+    letter-spacing: -0.025rem;
+}
+main {
+    max-width:  960px;
+    margin: auto;
+    padding: 2rem;
+}
+ .vitrine {
+    background-color: var(--ui-surface-vitrine);
+    border: 1px solid var(--ui-bordure);
+    border-radius: 16px;
+    padding: 1.5rem;
+ }
+.colonnes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+.colonnes .groupe{
+    border-bottom: none;
+}
+.groupe{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--ui-bordure);
+}
+.groupe:last-child{
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.groupe-titre{
+    width: 100%;
+    margin : 0;
+    font-size: 0.80rem;
+    font-weight: 400;
+    color: var(--ui-texte-attenuee);
+}
+
+.section-entete{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 1rem;
+}
+.section-entete h2{
+    margin: 0;
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+.section-entete p{
+    margin: 0;
+    margin-top :0.25rem;
+    font-size: 0.875rem;
+    color: var(--ui-texte-attenuee);
+}
+section{
+    margin-bottom: 3rem;
+}
+.cartes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+.carte-titre{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+}
+.carte-actions{
+    display: flex;
+    justify-content: end;
+    gap: 0.5rem;
+}
+.toast {
+    position: fixed;
+    bottom : 1.5rem;
+    right: 1.5rem;
+    background-color: var(--ui-surface);
+    border-radius: 9999px;  
+    font-size: 0.8125rem;
+    padding: 0.625rem 1rem;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 10%);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+.toast.visible {
+    opacity: 1;
+}
+.formulaire{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem 0.75rem;
+    font-size: 0.8125rem;
+    width: 100%;
+    margin-top: 0.5rem;
+
+}
+.tester{
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--ui-surface);
+    border: 1px solid var(--ui-bordure);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.75rem;
+
+}
+.formulaire label{
+    color: var(--ui-texte-attenuee);
+}
+
+.cases label {
+    color: var(--ui-texte);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.bouton-colonnes{
+    display: grid;
+    grid-template-columns: 7fr 5fr;
+    gap: 1.5rem;
+}
+.cases {
+    display: flex;
+    gap: 0.75rem;
+    flex-direction: column;
+    
+}
+.champ-large, .cases {
+    grid-column: 1/ -1;
+}
+.formulaire select, .formulaire input[type="text"]{
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--ui-surface);
+    border: 1px solid var(--ui-bordure);
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.625rem;
+    margin-top: 0.25rem;
+    font: inherit;
+    color: var(--ui-texte);
+}
+
+/* Sur les petits écrans */
+@media (max-width: 768px) {
+    /* Une seule colonne */
+    .bouton-colonnes,
+    .colonnes,
+    .cartes {
+        grid-template-columns: 1fr;
+    }
+    main{
+        padding: 1rem;
+    }
+
+    /* Un header plus compact */
+    .header-contenu {
+        padding: 1rem;
+    }
+
+    /* Le badge « Lit 3 » disparaît */
+    header ui-badge {
+        display: none;
+    }
+
+    /* Un titre un peu plus petit */
+    .intro h1 {
+        font-size: 1.875rem;
+    }
+}
