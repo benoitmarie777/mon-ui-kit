@@ -6,6 +6,7 @@ import { playwright } from '@vitest/browser-playwright';
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: "/mon-ui-kit/",
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
